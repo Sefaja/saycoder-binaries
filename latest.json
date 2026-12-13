@@ -1,19 +1,15 @@
 {
-  "version": "1.2.6",
-  "notes": "Redesigned settings with a reopen-window switch, shortcuts to move a project up and down, and links marked by the running program open again.",
-  "pub_date": "2026-11-22T16:53:37Z",
+  "version": "1.2.7",
+  "notes": "Saycoder 1.2.7",
+  "pub_date": "2026-12-13T17:02:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTGlCT0FnMHZTc2poeW1HaCt5ck1Fc3VXNFRCa1JCUGw0dStNVWdodEhucDk0Y2Yzdk5iNEVxNE1naFd5UnZzT0s3TTBjRnU1K3loQjlCV2VKd0VaaVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzY1NDkxCWZpbGU6U2F5Y29kZXJfMS4yLjZfeDY0LXNldHVwLmV4ZQpwZmRJRUswVWhlWmFFcDlIMXpPby9sRHU5Vk5zbzN6bGpkeUFiSnJOV1Y4OHd5em9EbmREMUp0OWNTdnlUTTFYNFJPZEZGaHI1aGFQRk5kS0ZTT1VBUT09Cg==",
-      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.6/Saycoder-1.2.6-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTG1VUWJjVjdrRnN5TlNQRjV4NnZFaktPSUZpbDNncjZxc1hwOWE2cHhKeEp4WVYvY0FXNTRnWWd5SDZOYTY3MEFKa21JUi9QZlAzcWloZm4rYkFuQndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc5NzU1CWZpbGU6U2F5Y29kZXJfMS4yLjdfeDY0LXNldHVwLmV4ZQpLbGlxMzFMdldMazhoL0VxcTRXRVFMRTR4VjR3YVM0OXA3ZUYrZmlESkJlRW1tUlFRVlh0NW5CS0pkMlY2cC9BUFJRWk1lYkxhUmtKL1d0Q29pYXFBUT09Cg==",
+      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.7/Saycoder-1.2.7-x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTG9CbW9lbzluMjhqY2NzL1pVRGQ5bnZuOGJNa0RjMkpkODhUeWJrNGxHQ1V6V1dBQUVNOWdjYm9sMDE5Z0QxM3dOSGcxZU45Z05hTkljV0tIbmFlR0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzY1NzU2CWZpbGU6U2F5Y29kZXIuYXBwLnRhci5negprWUJEQlF3UUFpWm5qN2hYcFZkemdXbUJyYWF5TFpuNE1MMVRQZ1U0Zi94UUpQMDBQK3ZJRlpLSCtSUFF5OVNwTmhpVlZvRyt3WGVrcGZKaGFhb2VCdz09Cg==",
-      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.6/Saycoder-1.2.6-aarch64.app.tar.gz"
-    },
-    "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTHRYNEJJQzVXdXM3Z2toUXRhemltWU03cDlvMFFEZkZ2WkJ6Rkw1RENIdS9PT1RLVzliTXdudXdoN1hPcnlTa3ZQYUFTL3NvWTlBMUNucVZNbVF6OWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzY2NDA2CWZpbGU6U2F5Y29kZXItMS4yLjYteDg2XzY0LkFwcEltYWdlCnloREpYMC9KeFAwVkhRZGk2WnF6VlJaOXZFbkY5cVdFUzJhUlk5NkF0dDlmYmh0cnVyWGlNTU1YV2k5UiswdmI2VDd4M3VYL1ZRNDZXVDVPVTk0NUF3PT0K",
-      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.6/Saycoder-1.2.6-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTG82dHJ6N0RDTi9RaUFORVV3MUlrdFBJZm1xbUl4RTQySS9FT1RkajU2cHpZVzcxYlRpNERjajFlMCs5OXZJREVXUk43VmlXcUV2MGc0SDA2b29aclFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgwMzA4CWZpbGU6U2F5Y29kZXIuYXBwLnRhci5negp4eGNWK1k5SWRvUmhpU1lJWEE1UFNVeTRDMXJhWlJYaVgxOXlZZk1La3VseXFHdmdHQm5QRE5UTDZvUWZqYjFGeHNKN041OXNsS2pYVnlMQTRGZnNEUT09Cg==",
+      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.7/Saycoder-1.2.7-aarch64.app.tar.gz"
     }
   }
 }
