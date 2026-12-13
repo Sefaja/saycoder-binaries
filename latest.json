@@ -1,15 +1,19 @@
 {
-  "version": "1.2.7",
-  "notes": "Saycoder 1.2.7",
-  "pub_date": "2026-12-13T17:02:50Z",
+  "version": "1.2.8",
+  "notes": "Saycoder 1.2.8",
+  "pub_date": "2026-12-13T19:21:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTG1VUWJjVjdrRnN5TlNQRjV4NnZFaktPSUZpbDNncjZxc1hwOWE2cHhKeEp4WVYvY0FXNTRnWWd5SDZOYTY3MEFKa21JUi9QZlAzcWloZm4rYkFuQndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc5NzU1CWZpbGU6U2F5Y29kZXJfMS4yLjdfeDY0LXNldHVwLmV4ZQpLbGlxMzFMdldMazhoL0VxcTRXRVFMRTR4VjR3YVM0OXA3ZUYrZmlESkJlRW1tUlFRVlh0NW5CS0pkMlY2cC9BUFJRWk1lYkxhUmtKL1d0Q29pYXFBUT09Cg==",
-      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.7/Saycoder-1.2.7-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTHJnNDZhcUV2dm9FazNzeHJLNVJuRzFWWDkyRmtDRU4zcGRmZW01bFJ5S0dLY1BwUVVQY1Rpa2NaaDNwLzhPSytYTFRPSEptU2hBM3l4dXg4aHZPelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg3MDQwCWZpbGU6U2F5Y29kZXJfMS4yLjhfeDY0LXNldHVwLmV4ZQpjQVFCWm9GY2Fpa1BDT0tsVnBDbWErZytrN0VsenExV1hOMlp2T2lXVGIwSmdGbTRXVHFETDFJQ3F1TDM5RDFubGxmMFVudkFFOE5uRnZ4Y2RwT1pDdz09Cg==",
+      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.8/Saycoder-1.2.8-x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTG82dHJ6N0RDTi9RaUFORVV3MUlrdFBJZm1xbUl4RTQySS9FT1RkajU2cHpZVzcxYlRpNERjajFlMCs5OXZJREVXUk43VmlXcUV2MGc0SDA2b29aclFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgwMzA4CWZpbGU6U2F5Y29kZXIuYXBwLnRhci5negp4eGNWK1k5SWRvUmhpU1lJWEE1UFNVeTRDMXJhWlJYaVgxOXlZZk1La3VseXFHdmdHQm5QRE5UTDZvUWZqYjFGeHNKN041OXNsS2pYVnlMQTRGZnNEUT09Cg==",
-      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.7/Saycoder-1.2.7-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTGdKRkNqK0kvUmhSYVNtdEo4bk5uZTNJYUNQNjBmTit3NVdJNUlpbWV1eDJiaWw3TURUckRHRlBOMWptZVJkclNTOTFWcTh0QWVsYlB2MGlmVXNrV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg4MzA3CWZpbGU6U2F5Y29kZXIuYXBwLnRhci5negpWUVRMSE80MWZFMmRDS04wNlR2NnNmYVNqUDJSdEt6MG83eE9EL09ScUJGaWpEMnFHTUJHNGg3ZEZ3QStCaXhGUVdDWHpMeEphK3JIeVNJSE1TeUFBUT09Cg==",
+      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.8/Saycoder-1.2.8-aarch64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST3VFK2lRYUFlTHVpZzVTQlZKd1E1MnIwWEtiR2hwRVRiU1R4RCt3Q0VXdk9tWkZ2Z1piRm5vSmVlVVdxQlEwbWpZZEZWbWFRTUJxbDNoWTE4UHFTc0RGNXRZalFYaXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg5Njg4CWZpbGU6U2F5Y29kZXItMS4yLjgteDg2XzY0LkFwcEltYWdlCjlzNTN4ZDc1ZkFrQ0hHcXl6K3JGdU9rMTh4ZXc3T0RGTUxFMG13NnVBTS9YNkd0djN6ajdxUW0zMjNwTHlla2s5Yko1TkNyUUR2N2lqVEJ1ZGc1aEJnPT0K",
+      "url": "https://github.com/Sefaja/saycoder-binaries/releases/download/v1.2.8/Saycoder-1.2.8-x86_64.AppImage"
     }
   }
 }
